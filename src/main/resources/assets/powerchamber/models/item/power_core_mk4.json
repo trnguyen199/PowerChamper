@@ -1,0 +1,7 @@
+{
+  "parent": "powerchamber:item/power_core_base",
+  "textures": {
+    "trim": "minecraft:block/netherite_block",
+    "core": "minecraft:block/emerald_block"
+  }
+}

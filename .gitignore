@@ -1,0 +1,42 @@
+# ==========================================
+# Gradle & Build Artifacts
+# ==========================================
+.gradle/
+build/
+out/
+bin/
+!gradle/wrapper/gradle-wrapper.jar
+!gradle/wrapper/gradle-wrapper.properties
+
+# ==========================================
+# Minecraft Run & Test Directories
+# ==========================================
+run/
+runs/
+run-gametest/
+crash-reports/
+logs/
+*.log
+
+# ==========================================
+# IDEs & Editors (IntelliJ IDEA, VS Code, Eclipse)
+# ==========================================
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.project
+.classpath
+.settings/
+.factorypath
+
+# ==========================================
+# OS & Temporary Files
+# ==========================================
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*~
+exports/*.zip

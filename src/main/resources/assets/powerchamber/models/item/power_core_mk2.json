@@ -1,0 +1,7 @@
+{
+  "parent": "powerchamber:item/power_core_base",
+  "textures": {
+    "trim": "minecraft:block/copper_block",
+    "core": "minecraft:block/redstone_block"
+  }
+}

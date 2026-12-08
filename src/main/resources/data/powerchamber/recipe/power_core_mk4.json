@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "EBE",
+    "DND",
+    "EBE"
+  ],
+  "key": {
+    "E": { "item": "minecraft:ender_eye" },
+    "B": { "item": "minecraft:blaze_rod" },
+    "D": { "item": "minecraft:diamond" },
+    "N": { "item": "minecraft:netherite_ingot" }
+  },
+  "result": {
+    "id": "powerchamber:power_core_mk4",
+    "count": 1
+  }
+}

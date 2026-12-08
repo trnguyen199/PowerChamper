@@ -1,0 +1,22 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "ACC",
+    "BSC",
+    "D  "
+  ],
+  "key": {
+    "A": { "item": "minecraft:amethyst_shard" },
+    "C": { "item": "minecraft:copper_block" },
+    "B": { "item": "minecraft:blaze_rod" },
+    "S": { "item": "minecraft:netherite_scrap" },
+    "D": { "item": "minecraft:ancient_debris" }
+  },
+  "result": {
+    "id": "powerchamber:power_chamber",
+    "count": 1,
+    "components": {
+      "powerchamber:gun_level": 1
+    }
+  }
+}

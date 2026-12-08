@@ -1,0 +1,49 @@
+name: ✨ Feature Request
+description: Suggest a new firing mode, upgrade core, visual effect, or config option for Power Chamber.
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Have an awesome idea for **Power Chamber**? Share your suggestion below!
+
+  - type: dropdown
+    id: category
+    attributes:
+      label: Feature Category
+      options:
+        - Firing Mode / Elemental Core
+        - Survival Crafting & Progression Balance
+        - Visual / Audio / Game Feel Effects
+        - Server Performance & Config Options
+        - Mod Compatibility / Integration
+        - Other
+    validations:
+      required: true
+
+  - type: textarea
+    id: problem_or_motivation
+    attributes:
+      label: Motivation / Gameplay Goal
+      description: Why would this feature make Power Chamber more fun, balanced, or server-friendly?
+      placeholder: "When fighting bosses underground, it would be awesome if..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: proposed_solution
+    attributes:
+      label: Proposed Design
+      description: Describe how the feature, recipe, keybind, or mechanic should work in-game.
+      placeholder: "Add a new..."
+    validations:
+      required: true
+
+  - type: textarea
+    id: additional_context
+    attributes:
+      label: Additional Context / Mockups (Optional)
+      description: Any reference screenshots, stats, or examples from other mods/games.
+    validations:
+      required: false

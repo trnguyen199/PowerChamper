@@ -1,0 +1,42 @@
+{
+    "parent":  "powerchamber:item/power_chamber_base",
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "translation":  [
+                                                                      0,
+                                                                      1.8,
+                                                                      0.8
+                                                                  ],
+                                                  "rotation":  [
+                                                                   0,
+                                                                   0,
+                                                                   0
+                                                               ],
+                                                  "scale":  [
+                                                                0.58,
+                                                                0.58,
+                                                                0.58
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "translation":  [
+                                                                     0,
+                                                                     1.8,
+                                                                     0.8
+                                                                 ],
+                                                 "rotation":  [
+                                                                  0,
+                                                                  0,
+                                                                  0
+                                                              ],
+                                                 "scale":  [
+                                                               0.58,
+                                                               0.58,
+                                                               0.58
+                                                           ]
+                                             }
+                },
+    "textures":  {
+                     "energy":  "minecraft:block/ochre_froglight_top"
+                 }
+}

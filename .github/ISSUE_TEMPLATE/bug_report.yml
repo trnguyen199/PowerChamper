@@ -1,0 +1,81 @@
+name: 🐛 Bug Report
+description: Report a crash, bug, or unexpected behavior in Power Chamber.
+title: "[Bug]: "
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for taking the time to report an issue with **Power Chamber**! Please fill out the details below so we can reproduce and fix it quickly.
+
+  - type: input
+    id: minecraft_version
+    attributes:
+      label: Minecraft Version
+      description: Which Minecraft version are you running?
+      placeholder: "1.21.1"
+      value: "1.21.1"
+    validations:
+      required: true
+
+  - type: input
+    id: mod_version
+    attributes:
+      label: Power Chamber Mod Version
+      description: Exact version of the Power Chamber JAR file.
+      placeholder: "1.5.0"
+    validations:
+      required: true
+
+  - type: dropdown
+    id: mod_loader
+    attributes:
+      label: Mod Loader & Environment
+      description: Select your Mod Loader and whether this happened in Singleplayer or Multiplayer.
+      options:
+        - Fabric (Singleplayer / Client)
+        - Fabric (Dedicated Server / Multiplayer)
+        - Quilt
+    validations:
+      required: true
+
+  - type: input
+    id: loader_api_versions
+    attributes:
+      label: Fabric Loader & Fabric API Versions
+      placeholder: "Fabric Loader 0.16.5 / Fabric API 0.107.0+1.21.1"
+    validations:
+      required: true
+
+  - type: textarea
+    id: other_mods
+    attributes:
+      label: Installed Mods List
+      description: List other mods installed alongside Power Chamber (or write "Only Fabric API" if testing clean).
+      placeholder: |
+        - Fabric API 0.107.0+1.21.1
+        - Sodium 0.6.0
+        - Mod Menu 11.0.3
+    validations:
+      required: true
+
+  - type: textarea
+    id: description
+    attributes:
+      label: Bug Description & Steps to Reproduce
+      description: Clearly describe what happened, which Gun Level / Firing Mode you used, and how to reproduce it.
+      placeholder: |
+        1. Equip Power Chamber (Level 5, Railgun Beam mode)
+        2. Hold right-click for 9 seconds...
+        3. Expected: ... / Actual: ...
+    validations:
+      required: true
+
+  - type: input
+    id: crash_log
+    attributes:
+      label: Crash Report / latest.log Link (mclo.gs or Pastebin)
+      description: Upload your `crash-reports/...` or `logs/latest.log` to https://mclo.gs or https://pastebin.com and paste the link here.
+      placeholder: "https://mclo.gs/xxxxxxx"
+    validations:
+      required: false

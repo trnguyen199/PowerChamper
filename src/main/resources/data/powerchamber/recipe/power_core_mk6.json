@@ -1,0 +1,18 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    "CEC",
+    "NSN",
+    "CEC"
+  ],
+  "key": {
+    "C": { "item": "minecraft:echo_shard" },
+    "E": { "item": "minecraft:ender_eye" },
+    "N": { "item": "minecraft:netherite_ingot" },
+    "S": { "item": "minecraft:nether_star" }
+  },
+  "result": {
+    "id": "powerchamber:power_core_mk6",
+    "count": 1
+  }
+}

@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "id": "powerchamber",
+  "version": "${version}",
+  "name": "Power Chamber",
+  "description": "Power Chamber is a twin-barrel sci-fi energy rail-shotgun with six survival upgrade levels, four tactical firing modes, thermal overheat, three-stage charging, camera shake and config GUI.",
+  "authors": ["trnguyen199"],
+  "contact": {
+    "homepage": "https://github.com/trnguyen199/PowerChamper",
+    "sources": "https://github.com/trnguyen199/PowerChamper",
+    "issues": "https://github.com/trnguyen199/PowerChamper/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/powerchamber/icon.png",
+  "environment": "*",
+  "mixins": ["powerchamber.client.mixins.json"],
+  "entrypoints": {
+    "main": ["com.example.powerchamber.PowerChamberMod"],
+    "client": ["com.example.powerchamber.PowerChamberClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.5",
+    "minecraft": "1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}

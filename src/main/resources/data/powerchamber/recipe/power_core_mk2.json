@@ -1,0 +1,17 @@
+{
+  "type": "minecraft:crafting_shaped",
+  "pattern": [
+    " R ",
+    "RDR",
+    " C "
+  ],
+  "key": {
+    "R": { "item": "minecraft:redstone" },
+    "D": { "item": "minecraft:diamond" },
+    "C": { "item": "minecraft:copper_block" }
+  },
+  "result": {
+    "id": "powerchamber:power_core_mk2",
+    "count": 1
+  }
+}

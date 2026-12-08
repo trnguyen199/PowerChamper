@@ -1,0 +1,29 @@
+{
+    "parent":  "powerchamber:item/power_chamber_base",
+    "overrides":  [
+                      {
+                          "predicate":  {
+                                            "powerchamber:charge":  0.001
+                                        },
+                          "model":  "powerchamber:item/power_chamber_green"
+                      },
+                      {
+                          "predicate":  {
+                                            "powerchamber:charge":  0.333
+                                        },
+                          "model":  "powerchamber:item/power_chamber_gold"
+                      },
+                      {
+                          "predicate":  {
+                                            "powerchamber:charge":  0.666
+                                        },
+                          "model":  "powerchamber:item/power_chamber_red"
+                      },
+                      {
+                          "predicate":  {
+                                            "powerchamber:charge":  1
+                                        },
+                          "model":  "powerchamber:item/power_chamber_charged"
+                      }
+                  ]
+}

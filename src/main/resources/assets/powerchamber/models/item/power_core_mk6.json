@@ -1,0 +1,7 @@
+{
+  "parent": "powerchamber:item/power_core_base",
+  "textures": {
+    "trim": "minecraft:block/sculk_catalyst_top",
+    "core": "minecraft:block/sea_lantern"
+  }
+}
